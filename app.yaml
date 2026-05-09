@@ -1,5 +1,5 @@
 runtime: nodejs20 # Versi Node.js terbaru di App Engine
-env: tugas3-frontend
+env: standard
 
 handlers:
   # Menangani folder root agar langsung membuka index.html
