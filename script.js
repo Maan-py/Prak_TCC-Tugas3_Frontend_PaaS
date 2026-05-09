@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:3000/api/notes";
+const BASE_URL = "https://be-rest-805566040091.us-central1.run.app/api/notes";
 
 const createNote = async (title, content) => {
   const url = `${BASE_URL}`;
